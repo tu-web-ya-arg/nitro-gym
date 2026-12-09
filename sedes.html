@@ -1,0 +1,420 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sedes — NITROGYM (8 Sucursales en CABA y GBA)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'nitro-brand': '#F23D14',
+        'primary': '#FF5631',
+        'on-primary': '#260300',
+        'primary-container': '#8C1900',
+        'on-primary-container': '#FFDAD2',
+        'secondary': '#FFB4A3',
+        'on-secondary': '#630F00',
+        'secondary-container': '#2F3034',
+        'on-secondary-container': '#E2E2E6',
+        'tertiary': '#A3C9FF',
+        'on-tertiary': '#00315C',
+        'background': '#111316',
+        'on-background': '#F0F0F4',
+        'surface': '#111316',
+        'surface-container-lowest': '#0C0E11',
+        'surface-container-low': '#1A1C1F',
+        'surface-container': '#1E2023',
+        'surface-container-high': '#282A2D',
+        'surface-container-highest': '#333538',
+        'on-surface': '#F0F0F4',
+        'on-surface-variant': '#C6C6CA',
+        'outline': '#5D5E62',
+        'outline-variant': '#2F3034',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Archivo"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Recursive:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Corporate Header -->
+  <header class="sticky top-0 z-50 bg-surface-container-lowest border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-md md:px-xl h-20 flex items-center justify-between gap-lg">
+      <a href="index.html" class="flex items-center gap-sm shrink-0">
+        <span class="material-symbols-outlined text-nitro-brand text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+        <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-tight text-on-surface uppercase">NITROGYM</span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-xl">
+        <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Inicio</span>
+        </a>
+        <a href="Sedes.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-xs">
+          <span data-design-text-token="label-lg">Sedes</span>
+        </a>
+        <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Nosotros</span>
+        </a>
+        <a href="actividades.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Actividades</span>
+        </a>
+        <a href="planes.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Planes</span>
+        </a>
+        <a href="contacto.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Contacto</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-md shrink-0">
+        <!-- COMPONENT: button-primary -->
+        <a href="https://linktr.ee/nitrogymm" target="_blank" rel="noopener" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm bg-primary text-on-primary font-label text-label-lg px-lg py-sm rounded hover:opacity-90 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">WhatsApp por sede</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Title & Filter Bar -->
+    <section class="bg-surface-container-lowest border-b border-outline-variant py-2xl">
+      <div class="max-w-7xl mx-auto px-md md:px-xl flex flex-col gap-lg">
+        <div class="flex flex-col gap-sm max-w-3xl">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary uppercase">Selector de Sucursales</span>
+          <h1 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase">Nuestras 8 sedes en CABA y GBA</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant">
+            Cada sede cuenta con su propio canal de consultas por WhatsApp en nuestro Linktree oficial. Filtrá por zona o novedad.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="flex flex-wrap items-center gap-sm" role="tablist" aria-label="Filtrar sedes">
+          <button type="button" data-filter="all" class="filter-btn bg-primary text-on-primary font-label text-label-lg px-md py-sm rounded transition-colors duration-state-change">Todas (8)</button>
+          <button type="button" data-filter="oeste" class="filter-btn bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label text-label-lg px-md py-sm rounded transition-colors duration-state-change">Zona Oeste (7)</button>
+          <button type="button" data-filter="norte" class="filter-btn bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label text-label-lg px-md py-sm rounded transition-colors duration-state-change">Zona Norte (1)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 8 Branches Grid -->
+    <section class="py-2xl border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-md md:px-xl flex flex-col gap-xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch" id="sedes-grid">
+
+          <!-- 1. Villa Ballester -->
+          <article data-zone="norte" data-category="activa" class="sede-card bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">1. Villa Ballester</h3>
+                <span class="bg-success text-on-success font-label text-label-sm px-sm py-xs rounded-full uppercase">Activa</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Independencia 5047, Villa Ballester</p>
+              <div class="pt-sm flex flex-col gap-xs font-mono text-body-sm text-on-surface tabular-nums">
+                <span>Lun–Vie: 7:00 – 23:00</span>
+                <span>Sáb: 9:00 – 18:00 · Dom: Cerrado</span>
+              </div>
+            </div>
+            <footer class="pt-md border-t border-outline-variant">
+              <a href="https://wa.me/5491149475960" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-full gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-md py-sm rounded hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">WhatsApp 11 4947-5960</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- 2. San Justo -->
+          <article data-zone="oeste" data-category="activa" class="sede-card bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">2. San Justo</h3>
+                <span class="bg-success text-on-success font-label text-label-sm px-sm py-xs rounded-full uppercase">Activa</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Diego Armando Maradona 3057, San Justo</p>
+              <div class="pt-sm flex flex-col gap-xs font-mono text-body-sm text-on-surface tabular-nums">
+                <span>Lun–Vie: 7:00 – 23:00</span>
+                <span>Sáb, Dom y Feriados: 9:00 – 20:00</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant pt-xs">Clases: Fitness, Taekwondo, CrossFit, Calistenia, Boxeo, Kick Boxing y BJJ.</p>
+            </div>
+            <footer class="pt-md border-t border-outline-variant">
+              <a href="https://wa.me/5491140832459" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-full gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-md py-sm rounded hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">WhatsApp 11 4083-2459</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- 3. Moreno -->
+          <article data-zone="oeste" data-category="activa" class="sede-card bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">3. Moreno</h3>
+                <span class="bg-success text-on-success font-label text-label-sm px-sm py-xs rounded-full uppercase">Activa</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Claudio María Joly 2626, Moreno</p>
+              <div class="pt-sm flex flex-col gap-xs font-mono text-body-sm text-on-surface tabular-nums">
+                <span>Lun–Vie: 7:00 – 23:00</span>
+                <span>Sáb: 9:00 – 18:00</span>
+              </div>
+            </div>
+            <footer class="pt-md border-t border-outline-variant">
+              <a href="https://wa.me/5491140885283" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-full gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-md py-sm rounded hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">WhatsApp 11 4088-5283</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- 4. Castelar -->
+          <article data-zone="oeste" data-category="activa" class="sede-card bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">4. Castelar</h3>
+                <span class="bg-success text-on-success font-label text-label-sm px-sm py-xs rounded-full uppercase">Activa</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Santa Rosa 1173, Castelar</p>
+              <div class="pt-sm flex flex-col gap-xs font-mono text-body-sm text-on-surface tabular-nums">
+                <span>Lun–Vie: 7:00 – 23:00</span>
+                <span>Sáb: 9:00 – 18:00</span>
+              </div>
+            </div>
+            <footer class="pt-md border-t border-outline-variant">
+              <a href="https://wa.me/5491157314695" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-full gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-md py-sm rounded hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">WhatsApp 11 5731-4695</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- 5. Laferrere Línea 1 -->
+          <article data-zone="oeste" data-category="activa" class="sede-card bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">5. Laferrere Línea 1</h3>
+                <span class="bg-success text-on-success font-label text-label-sm px-sm py-xs rounded-full uppercase">Activa</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Piedra Buena 6075, Laferrere</p>
+              <div class="pt-sm flex flex-col gap-xs font-mono text-body-sm text-on-surface tabular-nums">
+                <span>Lun–Vie: 7:00 – 23:00</span>
+                <span>Sáb: 9:00 – 18:00</span>
+              </div>
+            </div>
+            <footer class="pt-md border-t border-outline-variant">
+              <a href="https://wa.me/5491140840287" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-full gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-md py-sm rounded hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">WhatsApp 11 4084-0287</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- 6. Laferrere Línea 2 -->
+          <article data-zone="oeste" data-category="activa" class="sede-card bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">6. Laferrere Línea 2</h3>
+                <span class="bg-success text-on-success font-label text-label-sm px-sm py-xs rounded-full uppercase">Activa</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Echeverría 6050, Laferrere</p>
+              <div class="pt-sm flex flex-col gap-xs font-mono text-body-sm text-on-surface tabular-nums">
+                <span>Lun–Vie: 7:00 – 23:00</span>
+                <span>Sáb: 9:00 – 18:00</span>
+              </div>
+            </div>
+            <footer class="pt-md border-t border-outline-variant">
+              <a href="https://wa.me/5491140840287" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-full gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-md py-sm rounded hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">WhatsApp 11 4084-0287</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- 7. Morón -->
+          <article data-zone="oeste" data-category="novedad" class="sede-card bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">7. Morón</h3>
+                <span class="bg-warning text-on-warning font-label text-label-sm px-sm py-xs rounded-full uppercase">Ampliación</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Av. Eva Perón 3660, Morón</p>
+              <div class="pt-sm flex flex-col gap-xs font-mono text-body-sm text-on-surface tabular-nums">
+                <span>Lun–Vie: 7:00 – 23:00</span>
+                <span>Sáb: 9:00 – 18:00</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant pt-xs">Clases: Stretching, GAP, Zumba, Aerobox, Jump, Body Pump, Funcional Aeróbico y Bachata.</p>
+            </div>
+            <footer class="pt-md border-t border-outline-variant">
+              <a href="https://wa.me/5491136413885" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-full gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-md py-sm rounded hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">WhatsApp 11 3641-3885</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- 8. Villa Luzuriaga -->
+          <article data-zone="oeste" data-category="activa" class="sede-card bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-lg h-full">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">8. Villa Luzuriaga</h3>
+                <span class="bg-success text-on-success font-label text-label-sm px-sm py-xs rounded-full uppercase">Activa</span>
+              </div>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Bruselas 32, Villa Luzuriaga</p>
+              <div class="pt-sm flex flex-col gap-xs font-mono text-body-sm text-on-surface tabular-nums">
+                <span>Lun–Vie: 7:00 – 23:00</span>
+                <span>Sáb: 9:00 – 18:00</span>
+              </div>
+            </div>
+            <footer class="pt-md border-t border-outline-variant">
+              <a href="https://wa.me/5491125072379" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-full gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-md py-sm rounded hover:border-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">WhatsApp 11 2507-2379</span>
+              </a>
+            </footer>
+          </article>
+
+        </div>
+
+        <!-- Reference Note: Palermo -->
+        <aside class="bg-surface-container-low border border-outline-variant rounded-md p-lg flex items-start gap-md">
+          <span class="material-symbols-outlined text-warning text-headline-md shrink-0" aria-hidden="true">info</span>
+          <div class="flex flex-col gap-xs">
+            <h4 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Nota sobre sede Palermo (Av. Córdoba 3358)</h4>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Aparece en algunos directorios externos (referencia pase mensual ~$70.000, diario $12.000, Lun–Vie 6:00–23:59), pero no figura en el Linktree oficial de la cadena. Estado operativo pendiente de confirmación.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Corporate Footer -->
+  <footer class="bg-surface-container-lowest border-t border-outline-variant py-2xl">
+    <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 md:grid-cols-4 gap-xl">
+      <div class="md:col-span-2 flex flex-col gap-sm">
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined text-nitro-brand text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg font-extrabold text-on-surface uppercase">NITROGYM</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant max-w-md">
+          Cadena de gimnasios con 8 sedes activas en CABA y Gran Buenos Aires. Musculación, CrossFit al aire libre y salas climatizadas.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface uppercase">Mapa del sitio</h4>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+          <li><a href="index.html" class="hover:text-on-surface">Home Corporativa</a></li>
+          <li><a href="Sedes.html" class="hover:text-on-surface">Sedes (8 sucursales)</a></li>
+          <li><a href="../home-corporativa/index.html#actividades" class="hover:text-on-surface">Actividades</a></li>
+          <li><a href="../home-corporativa/index.html#planes" class="hover:text-on-surface">Planes</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface uppercase">Canales oficiales</h4>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+          <li><a href="https://linktr.ee/nitrogymm" target="_blank" rel="noopener" class="hover:text-on-surface">linktr.ee/nitrogymm</a></li>
+          <li><a href="https://www.instagram.com/nitrogymm/" target="_blank" rel="noopener" class="hover:text-on-surface">Instagram @nitrogymm</a></li>
+          <li><a href="https://www.youtube.com/@NitroGymTV" target="_blank" rel="noopener" class="hover:text-on-surface">YouTube @NitroGymTV</a></li>
+          <li><a href="https://nitrocastelar.misactividades.com" target="_blank" rel="noopener" class="hover:text-on-surface">MisActividades (Castelar)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-md md:px-xl mt-xl pt-lg border-t border-outline-variant flex flex-col sm:flex-row justify-between gap-sm font-body text-body-sm text-on-surface-variant">
+      <span>© 2026 NITROGYM. Todos los derechos reservados.</span>
+      <span>Razón social y CUIT a confirmar para pie legal.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.sede-card');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+          });
+          btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+          btn.classList.add('bg-primary', 'text-on-primary');
+
+          cards.forEach(function (card) {
+            const zone = card.getAttribute('data-zone');
+            const category = card.getAttribute('data-category');
+            const show =
+              filter === 'all' ||
+              (filter === 'novedad' && category === 'novedad') ||
+              (filter === 'oeste' && zone === 'oeste') ||
+              (filter === 'norte' && zone === 'norte');
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

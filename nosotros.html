@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros — NITROGYM</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'nitro-brand': '#F23D14',
+        'primary': '#FF5631',
+        'on-primary': '#260300',
+        'primary-container': '#8C1900',
+        'on-primary-container': '#FFDAD2',
+        'secondary': '#FFB4A3',
+        'on-secondary': '#630F00',
+        'secondary-container': '#2F3034',
+        'on-secondary-container': '#E2E2E6',
+        'tertiary': '#A3C9FF',
+        'on-tertiary': '#00315C',
+        'background': '#111316',
+        'on-background': '#F0F0F4',
+        'surface': '#111316',
+        'surface-container-lowest': '#0C0E11',
+        'surface-container-low': '#1A1C1F',
+        'surface-container': '#1E2023',
+        'surface-container-high': '#282A2D',
+        'surface-container-highest': '#333538',
+        'on-surface': '#F0F0F4',
+        'on-surface-variant': '#C6C6CA',
+        'outline': '#5D5E62',
+        'outline-variant': '#2F3034',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Archivo"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Recursive:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Corporate Header -->
+  <header class="sticky top-0 z-50 bg-surface-container-lowest border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-md md:px-xl h-20 flex items-center justify-between gap-lg">
+      <a href="index.html" class="flex items-center gap-sm shrink-0">
+        <span class="material-symbols-outlined text-nitro-brand text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+        <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-tight text-on-surface uppercase">NITROGYM</span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-xl">
+        <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Inicio</span>
+        </a>
+        <a href="sedes.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Sedes</span>
+        </a>
+        <a href="nosotros.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-xs">
+          <span data-design-text-token="label-lg">Nosotros</span>
+        </a>
+        <a href="actividades.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Actividades</span>
+        </a>
+        <a href="planes.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Planes</span>
+        </a>
+        <a href="contacto.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Contacto</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-md shrink-0">
+        <!-- COMPONENT: button-primary -->
+        <a href="sedes.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm bg-primary text-on-primary font-label text-label-lg px-lg py-sm rounded hover:opacity-90 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Elegí tu sede</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Story -->
+    <section class="bg-surface-container-lowest border-b border-outline-variant py-2xl md:py-section">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-md">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary uppercase">Nuestra Historia · Desde 2022</span>
+          <h1 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase text-balance">Una cadena nacida en el barrio que sigue expandiéndose</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+            Desde mayo de 2022, NITROGYM construye espacios de entrenamiento pensados para que cada socio encuentre máquinas modernas, salones climatizados y un equipo de profes cercano sin pagar de más.
+          </p>
+        </div>
+        <div class="lg:col-span-5 grid grid-cols-2 gap-md">
+          <div class="rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYPCR6tmAh0BwCs0Wdd-rKMetHOn06K8MVWcibqMo0uIB6Fv78ivt8aZcu73bM2uMjBk8uVNBRJjeDmKeVo02dz3tGna_acB8WuRIumbO-JSRkbeKux95jwWNqas45lfJf2JNc6OHHN53peJm9AGZApjtlGEIElEo5X6oJLrPbbKlK4PusEeWQG51U0sU30GcphYMymWje-zMzVE3x4uwMHeILL9Ek6eeB7T9Y_sq7pPSJlpMSSHlRQv5f" alt="Fachada NITROGYM" class="w-full h-64 object-cover">
+          </div>
+          <div class="rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_lf4qaxE4z41WzCB5gYZbWa4VPNqI5Wr0yZ_p073ByoCLjAN8sng81CCyRAB3oJVqj0zS9KR_wH1JxuGvwTEZ0cR38No9i6FHNud7O-Z7VUQiNsm0ZMYP942Hlr3TJ0-PSOmrFnaVsBQONeacxZaTaveZvjGqiEt-f3s4s4qh-rhTCGv5bxkzyriElhkRYqY7LBSAveEkGYH4FpbDKeN1_yo9BD3qDGX1NHrRrkX7hZNBLwLhVmTA1WLS" alt="Interior NITROGYM con iluminación LED" class="w-full h-64 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline de Crecimiento -->
+    <section class="py-section border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-md md:px-xl flex flex-col gap-2xl">
+        <div class="flex flex-col gap-sm max-w-2xl">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary uppercase">Trayectoria</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">4 años de crecimiento sostenido</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+          <article class="bg-surface-container border border-outline-variant rounded-md p-xl flex flex-col gap-sm h-full">
+            <span data-design-text-token="label-lg" class="font-mono text-label-lg text-primary tabular-nums">MAYO 2022</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Origen de la marca</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Inicio oficial del ecosistema digital NITROGYM y consolidación de la identidad visual centrada en energía, fuerza y cercanía.
+            </p>
+          </article>
+
+          <article class="bg-surface-container border border-outline-variant rounded-md p-xl flex flex-col gap-sm h-full">
+            <span data-design-text-token="label-lg" class="font-mono text-label-lg text-primary tabular-nums">2023 – 2024</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Expansión en Zona Oeste</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Crecimiento multi-sede en San Justo, Moreno, Castelar, Morón, Villa Luzuriaga y doble presencia en Laferrere con gestión centralizada.
+            </p>
+          </article>
+
+          <article class="bg-surface-container border border-outline-variant rounded-md p-xl flex flex-col gap-sm h-full">
+            <span data-design-text-token="label-lg" class="font-mono text-label-lg text-primary tabular-nums">NOV 2025 – 2026</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Nueva sede y ampliaciones</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Apertura en Villa Ballester (Zona Norte), ampliación en curso en Morón y lanzamiento del canal oficial @NitroGymTV en YouTube.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cultura y Modelo de Gestión -->
+    <section class="py-section bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-center">
+        <div class="lg:col-span-5 rounded-md overflow-hidden border border-outline-variant bg-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLh5q9gcTdVqD58FPbzyVjizd-MMJjOqX7_iAP2oKaabUCXYTxqUVJUG8cPigehIS6AaZSqGppsbk9D4tSvwiecxvZTJB7cME939tkofq_TkQP-AISCRzggrv4kbGhTHsOjZD7kXaSMj5-bKGnpna-7ah4kEz9GdFAF9v2Y0IlZ2cnuWk2_-RleBtfXNi2rHKaHKyxDc-s8l8OhmqMwbchajnOtArsO_0EossEP3xnXl2L3VmKXFVoCc-z" alt="Equipamiento moderno en NITROGYM" class="w-full h-80 object-cover">
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col gap-lg">
+          <div class="flex flex-col gap-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary uppercase">Cómo trabajamos</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Estructura de cadena, atención de barrio</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+            <div class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Marketing unificado</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Comunicación centralizada en @nitrogymm para todas las sucursales.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">WhatsApp por sede</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cada sucursal responde de forma directa para resolver dudas al instante.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Limpieza e higiene</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Salones impecables y mantenimiento constante de cada máquina.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Comunidad Nitro</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Profes atentos en piso y un ambiente cómodo para entrenar todo el año.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Corporate Footer -->
+  <footer class="bg-surface-container-lowest border-t border-outline-variant py-2xl">
+    <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 md:grid-cols-4 gap-xl">
+      <div class="md:col-span-2 flex flex-col gap-sm">
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined text-nitro-brand text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-tight text-on-surface uppercase">NITROGYM</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant max-w-md">
+          Cadena de gimnasios con 8 sedes activas en CABA y Gran Buenos Aires. Musculación, CrossFit al aire libre y salas climatizadas.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface uppercase">Mapa del sitio</h4>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+          <li><a href="index.html" class="hover:text-on-surface">Home Corporativa</a></li>
+          <li><a href="sedes.html" class="hover:text-on-surface">Sedes (8 sucursales)</a></li>
+          <li><a href="actividades.html" class="hover:text-on-surface">Actividades</a></li>
+          <li><a href="planes.html" class="hover:text-on-surface">Planes</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface uppercase">Canales oficiales</h4>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+          <li><a href="https://linktr.ee/nitrogymm" target="_blank" rel="noopener" class="hover:text-on-surface">linktr.ee/nitrogymm</a></li>
+          <li><a href="https://www.instagram.com/nitrogymm/" target="_blank" rel="noopener" class="hover:text-on-surface">Instagram @nitrogymm</a></li>
+          <li><a href="https://www.youtube.com/@NitroGymTV" target="_blank" rel="noopener" class="hover:text-on-surface">YouTube @NitroGymTV</a></li>
+          <li><a href="contacto.html" class="hover:text-on-surface">Contacto por sede</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-md md:px-xl mt-xl pt-lg border-t border-outline-variant flex flex-col sm:flex-row justify-between gap-sm font-body text-body-sm text-on-surface-variant">
+      <span>© 2026 NITROGYM. Todos los derechos reservados.</span>
+      <span>Razón social y CUIT a confirmar para pie legal.</span>
+    </div>
+  </footer>
+
+
+
+</body></html>

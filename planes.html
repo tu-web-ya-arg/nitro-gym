@@ -1,0 +1,344 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planes y Tarifas — NITROGYM</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'nitro-brand': '#F23D14',
+        'primary': '#FF5631',
+        'on-primary': '#260300',
+        'primary-container': '#8C1900',
+        'on-primary-container': '#FFDAD2',
+        'secondary': '#FFB4A3',
+        'on-secondary': '#630F00',
+        'secondary-container': '#2F3034',
+        'on-secondary-container': '#E2E2E6',
+        'tertiary': '#A3C9FF',
+        'on-tertiary': '#00315C',
+        'background': '#111316',
+        'on-background': '#F0F0F4',
+        'surface': '#111316',
+        'surface-container-lowest': '#0C0E11',
+        'surface-container-low': '#1A1C1F',
+        'surface-container': '#1E2023',
+        'surface-container-high': '#282A2D',
+        'surface-container-highest': '#333538',
+        'on-surface': '#F0F0F4',
+        'on-surface-variant': '#C6C6CA',
+        'outline': '#5D5E62',
+        'outline-variant': '#2F3034',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Archivo"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Recursive:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Corporate Header -->
+  <header class="sticky top-0 z-50 bg-surface-container-lowest border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-md md:px-xl h-20 flex items-center justify-between gap-lg">
+      <a href="index.html" class="flex items-center gap-sm shrink-0">
+        <span class="material-symbols-outlined text-nitro-brand text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+        <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-tight text-on-surface uppercase">NITROGYM</span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-xl">
+        <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Inicio</span>
+        </a>
+        <a href="sedes.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Sedes</span>
+        </a>
+        <a href="nosotros.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Nosotros</span>
+        </a>
+        <a href="actividades.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Actividades</span>
+        </a>
+        <a href="planes.html" class="font-label text-label-lg text-primary border-b-2 border-primary py-xs">
+          <span data-design-text-token="label-lg">Planes</span>
+        </a>
+        <a href="contacto.html" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change py-xs">
+          <span data-design-text-token="label-lg">Contacto</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-md shrink-0">
+        <!-- COMPONENT: button-primary -->
+        <a href="https://linktr.ee/nitrogymm" target="_blank" rel="noopener" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm bg-primary text-on-primary font-label text-label-lg px-lg py-sm rounded hover:opacity-90 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Consultar cuota</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Header -->
+    <section class="bg-surface-container-lowest border-b border-outline-variant py-2xl">
+      <div class="max-w-7xl mx-auto px-md md:px-xl flex flex-col gap-md">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-primary uppercase">Transparencia de Cuotas</span>
+        <h1 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface uppercase max-w-3xl">Planes accesibles para entrenar todo el año</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose">
+          En un mercado donde la cuota típica en Argentina ronda los <strong class="text-on-surface tabular-nums">$52.000/mes</strong> (2026), NITROGYM se destaca por su mensualidad accesible, salones climatizados y equipamiento moderno.
+        </p>
+      </div>
+    </section>
+
+    <!-- Reference Plans Grid -->
+    <section class="py-section border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-3 gap-lg items-stretch">
+
+        <!-- Plan Basic (Ref. San Justo) -->
+        <article class="bg-surface-container border border-primary rounded-md p-xl flex flex-col justify-between gap-lg h-full">
+          <div class="flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm">
+              <span class="bg-primary text-on-primary font-label text-label-sm px-sm py-xs rounded-full uppercase">Referencia Principal</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sede San Justo</span>
+            </div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Plan Basic</h2>
+            <div class="flex items-baseline gap-sm">
+              <span data-design-text-token="headline-lg" class="font-mono text-headline-lg text-on-surface tabular-nums">$24.999</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">/ mes</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Ideal para entrenar musculación con máquinas modernas en ambiente climatizado a menos de la mitad del promedio del mercado.
+            </p>
+            <ul class="flex flex-col gap-sm font-body text-body-sm text-on-surface-variant pt-sm border-t border-outline-variant">
+              <li class="flex items-center gap-sm"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> Acceso a salón de musculación</li>
+              <li class="flex items-center gap-sm"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> Climatización completa todo el año</li>
+              <li class="flex items-center gap-sm"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> Asesoramiento de profes en piso</li>
+            </ul>
+          </div>
+          <a href="sedes.html" class="inline-flex items-center justify-center gap-sm bg-primary text-on-primary font-label text-label-lg px-lg py-md rounded hover:opacity-90 transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Confirmar en tu sede</span>
+          </a>
+        </article>
+
+        <!-- Pase Diario (Ref. Palermo) -->
+        <article class="bg-surface-container border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-lg h-full">
+          <div class="flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm">
+              <span class="bg-surface-container-high text-on-surface font-label text-label-sm px-sm py-xs rounded-full uppercase">Por jornada</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ref. Palermo</span>
+            </div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Pase Diario</h2>
+            <div class="flex items-baseline gap-sm">
+              <span data-design-text-token="headline-lg" class="font-mono text-headline-lg text-on-surface tabular-nums">$12.000</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">/ día</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Opción pensada para probar las instalaciones o entrenar de forma puntual sin abonar cuota mensual.
+            </p>
+            <ul class="flex flex-col gap-sm font-body text-body-sm text-on-surface-variant pt-sm border-t border-outline-variant">
+              <li class="flex items-center gap-sm"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> Acceso por 1 jornada completa</li>
+              <li class="flex items-center gap-sm"><span class="material-symbols-outlined text-success text-title-md" aria-hidden="true">check_circle</span> Sin matrícula ni permanencia</li>
+            </ul>
+          </div>
+          <a href="https://linktr.ee/nitrogymm" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-lg py-md rounded hover:border-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Consultar disponibilidad</span>
+          </a>
+        </article>
+
+        <!-- Pase Mensual Full (Ref. Palermo) -->
+        <article class="bg-surface-container border border-outline-variant rounded-md p-xl flex flex-col justify-between gap-lg h-full">
+          <div class="flex flex-col gap-md">
+            <div class="flex items-center justify-between gap-sm">
+              <span class="bg-warning text-on-warning font-label text-label-sm px-sm py-xs rounded-full uppercase">Ref. Externa</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ref. Palermo</span>
+            </div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Pase Mensual</h2>
+            <div class="flex items-baseline gap-sm">
+              <span data-design-text-token="headline-lg" class="font-mono text-headline-lg text-on-surface tabular-nums">~$70.000</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">/ mes</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Valor de referencia registrado para Palermo (Av. Córdoba 3358). Esta sede no figura en el Linktree oficial; operación pendiente de confirmar.
+            </p>
+            <ul class="flex flex-col gap-sm font-body text-body-sm text-on-surface-variant pt-sm border-t border-outline-variant">
+              <li class="flex items-center gap-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">info</span> Los planes pueden variar por sede</li>
+              <li class="flex items-center gap-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">info</span> Confirmar promociones vigentes por WA</li>
+            </ul>
+          </div>
+          <a href="sedes.html" class="inline-flex items-center justify-center gap-sm bg-surface-container-high text-on-surface border border-outline font-label text-label-lg px-lg py-md rounded hover:border-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Ver las 8 sedes oficiales</span>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Branch Pricing Matrix + FAQ -->
+    <section class="py-section bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 lg:grid-cols-12 gap-2xl items-start">
+        <div class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-md p-xl flex flex-col gap-lg">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Estado de tarifas por sede</h2>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant font-label text-label-sm text-on-surface-variant uppercase">
+                  <th class="py-sm pr-md">Sede</th>
+                  <th class="py-sm pr-md">Tarifa / Referencia</th>
+                  <th class="py-sm">Canal de consulta</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant font-body text-body-sm text-on-surface">
+                <tr>
+                  <td class="py-md pr-md font-semibold">San Justo</td>
+                  <td class="py-md pr-md font-mono text-primary tabular-nums">$24.999 / mes (Plan Basic)</td>
+                  <td class="py-md text-on-surface-variant">WhatsApp (Linktree)</td>
+                </tr>
+                <tr>
+                  <td class="py-md pr-md font-semibold">Villa Ballester <span class="text-primary">(¡Nueva!)</span></td>
+                  <td class="py-md pr-md text-on-surface-variant">Mensualidad accesible (confirmar monto)</td>
+                  <td class="py-md text-on-surface-variant">WhatsApp (Linktree)</td>
+                </tr>
+                <tr>
+                  <td class="py-md pr-md font-semibold">Castelar</td>
+                  <td class="py-md pr-md text-on-surface-variant">Planes online en MisActividades</td>
+                  <td class="py-md text-primary">nitrocastelar.misactividades.com</td>
+                </tr>
+                <tr>
+                  <td class="py-md pr-md font-semibold">Moreno / Morón / Laferrere x2 / V. Luzuriaga</td>
+                  <td class="py-md pr-md text-on-surface-variant">Cuota vigente y promos a confirmar</td>
+                  <td class="py-md text-on-surface-variant">WhatsApp por sede (Linktree)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Preguntas frecuentes</h2>
+
+          <div class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">¿Las cuotas son iguales en las 8 sedes?</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Cada sucursal puede tener planes y promociones locales. Consultá el valor vigente directo en el WhatsApp de tu sede.</p>
+          </div>
+
+          <div class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">¿Cómo me asocio o pago el mes?</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">En Castelar podés gestionar planes desde MisActividades; en el resto de las sedes te asesoramos por WhatsApp o en recepción.</p>
+          </div>
+
+          <div class="bg-surface-container border border-outline-variant rounded-md p-lg flex flex-col gap-xs">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">¿Hay pase por día?</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sí, podés consultar el valor del pase diario vigente en la recepción o WhatsApp de la sucursal que elijas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Corporate Footer -->
+  <footer class="bg-surface-container-lowest border-t border-outline-variant py-2xl">
+    <div class="max-w-7xl mx-auto px-md md:px-xl grid grid-cols-1 md:grid-cols-4 gap-xl">
+      <div class="md:col-span-2 flex flex-col gap-sm">
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined text-nitro-brand text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-tight text-on-surface uppercase">NITROGYM</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant max-w-md">
+          Cadena de gimnasios con 8 sedes activas en CABA y Gran Buenos Aires. Musculación, CrossFit al aire libre y salas climatizadas.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface uppercase">Mapa del sitio</h4>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+          <li><a href="index.html" class="hover:text-on-surface">Home Corporativa</a></li>
+          <li><a href="sedes.html" class="hover:text-on-surface">Sedes (8 sucursales)</a></li>
+          <li><a href="actividades.html" class="hover:text-on-surface">Actividades</a></li>
+          <li><a href="planes.html" class="hover:text-on-surface">Planes</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface uppercase">Canales oficiales</h4>
+        <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+          <li><a href="https://linktr.ee/nitrogymm" target="_blank" rel="noopener" class="hover:text-on-surface">linktr.ee/nitrogymm</a></li>
+          <li><a href="https://www.instagram.com/nitrogymm/" target="_blank" rel="noopener" class="hover:text-on-surface">Instagram @nitrogymm</a></li>
+          <li><a href="https://www.youtube.com/@NitroGymTV" target="_blank" rel="noopener" class="hover:text-on-surface">YouTube @NitroGymTV</a></li>
+          <li><a href="https://nitrocastelar.misactividades.com" target="_blank" rel="noopener" class="hover:text-on-surface">MisActividades (Castelar)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-md md:px-xl mt-xl pt-lg border-t border-outline-variant flex flex-col sm:flex-row justify-between gap-sm font-body text-body-sm text-on-surface-variant">
+      <span>© 2026 NITROGYM. Todos los derechos reservados.</span>
+      <span>Razón social y CUIT a confirmar para pie legal.</span>
+    </div>
+  </footer>
+
+
+
+</body></html>
